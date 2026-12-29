@@ -12,8 +12,8 @@
 
 verkodo is free software – everything included, no telemetry.
 
-> verkodo is at its beginning: there is nothing to install yet. Start with the
-> [whitepaper](https://github.com/verkodo/whitepaper).
+> **Status:** early – try it in [the web editor](https://verkodo.dev/editor/), or with `cargo install verkodo` on your own
+> device. Start with the [documentation](https://verkodo.dev) or the [whitepaper](https://github.com/verkodo/whitepaper).
 
 ### Same rules as falkOSS
 
