@@ -39,7 +39,7 @@ kodo   code
 | [verkodo](https://github.com/verkodo/verkodo) | the software and its documentation ([verkodo.dev](https://verkodo.dev/)) – `cargo install verkodo` |
 | [sciaro](https://github.com/verkodo/sciaro) | the body of knowledge – mathematics and law written in verkodo, sourced and checked by Lean; first: § 19 UStG |
 | [brand](https://github.com/verkodo/brand) | the brand kit – logo, colours, icons |
-| [whitepaper](https://github.com/verkodo/whitepaper) | the whitepaper – Markdown, set to PDF with Typst |
+| [whitepaper](https://github.com/verkodo/whitepaper) | why verkodo exists and what it wants to become |
 | [website](https://github.com/verkodo/website) | the landing page ([verkodo.org](https://verkodo.org/)) |
 
 <sub>verkodo is free software and a project of <a href="https://falkoss.org">falkOSS</a> – falkOSS – Falcon Lake Open Source Software gUG (haftungsbeschränkt) i. G., from Falkensee.</sub>
